@@ -25,20 +25,19 @@ Unless noted otherwise, these rules apply to Chrome:
 
 At 1st level, you may install up to 3 pieces of Chrome.
 
-**Netrunners:** You start with a Neural Port installed in a Neural Link slot, and it does not count against your 1st-level Chrome limit. You need it to use Hack abilities, and it means you can be Hacked.
-
+**Netrunners:** You start with a Neural Port installed in a Neural Link slot, and it does not count against your 1st-level Chrome limit. You need it to use Hack abilities.
 ## Starting Chrome
 
-- **Neural Port (Neural Link):** *A socket behind the ear and a cable that goes somewhere you should not.* You can use abilities with the Hack keyword.
-- **Cyberoptics (Optics):** *Replacement eyes with more settings than you will ever use.* You ignore concealment created by darkness, smoke or fog.
-- **Smartlink (Upper Motorics):** *Your gun tells your eyes where to look.* Once per round when you make a ranged weapon strike, it ignores 1 bane from cover.
-- **Reflex Booster (Neural Link):** *Your spine fires before your brain has an opinion.* You gain the Reflex Spike triggered action.
-- **Subdermal Plating (Internal):** *Armor sheets slid under the skin, visible only when you smile wrong.* You gain a +6 bonus to Stamina, and this bonus increases by 6 at 4th, 7th and 10th levels.
-- **Arm Blades (Upper Motorics):** *They fold out of your forearms, and they do not fold back in quietly.* Your unarmed free strikes count as weapon strikes and deal an extra 2 damage.
-- **Bone Lacing (Internal):** *Your skeleton is threaded with alloy, and the scales stopped making sense years ago.* You gain a +1 bonus to stability.
-- **Synthetic Plumbing (Internal):** *Pumps, seals and a coolant that clots faster than blood ever did.* You cannot be made bleeding.
+- **Neural Port (Neural Link):** *The Neural Link has been described by TIME magazine as humanity's newest organ. Includes a port mounted in the back of your neck and a cable emerging from your wrist, essential for life in the dark future. Allows you to interface and manipulate machines and devices easier.* You gain the Jack-In maneuver and while jacked in you gain 1 edge in power rolls related to the machine or device you are jacked into.
+- **Cyberoptics (Optics):** *Vat-grown, silicon-clad eyes, a screen built right into your skull that can be customized to your every need.* You gain 1 edge in power rolls related to sight. You are also able to display images, readouts or data into your field of view. Such as the UI of a device you are jacked into.
+- **Smartlink (Upper Motorics):** *An ad reads: Smartlink! Because aiming is so last century.* Once per round when you make a ranged weapon strike, you ignore 1 bane from cover.
+- **Reflex Booster (Neural Link):** *Fielded for the first time in the Registan Desert by the Red Army, vets from around that time said that dodging bullets was almost worth the heat.* You gain the Reflex Spike triggered action.
+- **Subdermal Plating (Internal):** *Thin ultralight carbon-kevlar film woven between the integumentary organ and muscle.* You gain a +6 bonus to Stamina, and this bonus increases by 6 at 4th, 7th and 10th levels.
+- **Arm Blades (Upper Motorics):** *Largely unpractical, mentally taxing, and spirtually ablating... Insanely cool though.* Your unarmed free strikes count as weapon strikes and deal an extra 2 damage.
+- **Bone Lacing (Internal):** *Thin titanium veins snake their way around your bones.* You gain a +1 bonus to stability.
+- **Synthetic Plumbing (Internal):** *One of the side effects causes you to stop having a perceptible pulse.* You cannot be made bleeding.
 - **Air Gap Module (Neural Link):** *A hardware switch that cuts every wireless port you own.* Hack abilities that target you take a bane.
-- **Failsafe (Neural Link):** *A dead-man circuit that power cycles your whole body on command.* If you are Jammed or Tagged, you can use a maneuver to end those conditions on yourself. You can use your Failsafe while you are Jammed.
+- **Failsafe (Neural Link):** *Turning it on and off again has and will always be a valid step in the troubleshooting process.* If you are Jammed or Tagged, you can use a maneuver to end those conditions on yourself. You can use your Failsafe while you are Jammed.
 
 **Reflex Spike (Triggered Action, Chrome).** Trigger: A creature targets you with a strike. Effect: The strike takes a bane. You can use Reflex Spike once per encounter.
 
