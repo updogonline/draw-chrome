@@ -25,7 +25,7 @@ Unless noted otherwise, these rules apply to Chrome:
 
 At 1st level, you may install up to 3 pieces of Chrome.
 
-**Netrunners:** You start with a Neural Port installed in a Neural Link slot, and it does not count against your 1st-level Chrome limit. You need it to use Hack abilities.
+**Netrunners:** You start with a Neural Port installed in a Neural Link slot, and it does not count against your 1st-level Chrome limit. It gives you no permanent Stress, and its slot does not count when you count filled slots for permanent Stress. You need it to use Hack abilities.
 ## Starting Chrome
 
 - **Neural Port (Neural Link):** *The Neural Link has been described by TIME magazine as humanity's newest organ. It includes a port mounted in the back of your neck and a cable emerging from your wrist, essential for life in the dark future.* You gain the Jack-In maneuver. While you are jacked in to a machine or device, you gain 1 edge on power rolls related to it.

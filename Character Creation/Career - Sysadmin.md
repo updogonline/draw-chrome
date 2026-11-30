@@ -8,7 +8,7 @@ tags: [draw-chrome, character-creation, career]
 **Signature Trait: Old Credentials.** You know how corporate networks are built because you kept one running. You gain an edge on tests to find a way into a corporation's network or facility, and once per Crash you can recall one useful detail about your former employer's security.
 
 - **Skills:** One skill from the crafting group and one skill from the knowledge group.
-- **Wealth:** +1.
+- **Wealth:** 2.
 - **Perk:** One perk from the knowledge group.
 
 **Quick Build:** Urban (Eavesdrop), Corporate (Persuade) and Managerial (Corporations).
