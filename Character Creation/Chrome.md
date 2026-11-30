@@ -43,11 +43,11 @@ At 1st level, you may install up to 3 pieces of Chrome.
 
 ## Fashionware
 
-Fashionware is cosmetic Chrome. It changes how you look, not what you can do, and it still has a wireless port. Light tattoos, chemskin, techhair, skinwatches and biomonitors are all Fashionware.
+Fashionware is cosmetic Chrome. It changes how you look, not what you can do, and it still has a wireless port. Fashionware is easy to get.
 
 Fashionware comes in 5 types:
 
-- **RealColor:** Reactive pigments in your skin let you change your complexion at will. Anyone who looks closely can tell RealColor from a natural complexion. You can apply it as a cream that lasts 48 hours or install it as a capsule that lasts about 2 years, and you can pattern it to look like an animal hide.
+- **RealColor:** Reactive pigments in your skin let you change your complexion at will. Anyone who looks closely can tell RealColor from a natural complexion. You can apply it as a cream that lasts 24 hours or install it as a capsule that lasts about 2 years, and you can pattern it to look like an animal hide.
 - **Light Tattoos:** Light tattoos are common and look identical to regular tattoos. They can emit light and do not need batteries.
 - **Contact Lenses:** Contact Lenses are a cheap alternative to cyberoptics. They let you change the color of your eyes.
 - **RealSkin:** RealSkin is the older sibling of RealColor. It looks like real skin, it can be furry and it is permanent. It can emit light patterns.
