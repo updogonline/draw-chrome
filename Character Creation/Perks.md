@@ -25,6 +25,7 @@ Perks are small, specific tricks that make you better at life outside of combat.
 - **Silver Tongue:** Once per Negotiation, you can reroll a failed Lie, Persuade or Flirt test and use the new roll.
 - **Crowd Work:** You gain an edge on Lead and Perform tests made in front of 10 or more people.
 - **Fixer's Number:** Once per Crash, you can call a contact who owes you a favor. The Director decides who picks up.
+- **Fashion Plate:** At character creation, you start with 2 pieces of Fashionware instead of 1.
 
 ## Intrigue Perks
 
