@@ -6,7 +6,7 @@ Draw Chrome is a cyberpunk hack of MCDM's Draw Steel, in early prototyping. This
 
 - `Draw Chrome.md`: home note, links every other note.
 - `Rules/`: Overview, Reskins, Conditions.
-- `Character Creation/`: Character Creation, Background, Skills, Career - Sysadmin, Traits, Chrome, Street Styles, Stress.
+- `Character Creation/`: Character Creation, Background, Languages, Skills, Perks, Career - Sysadmin, Traits, Chrome, Street Styles, Stress.
 - `Netrunner/`: Netrunner, Netrunner Tradition, Netrunning, Bandwidth, Cyberdeck, ICE, Remote Comms, Netrunner Abilities.
 - `Open Questions.md`: design questions still open.
 - `Sheets/`: the fillable PDF character sheet (Character and Chrome pages).

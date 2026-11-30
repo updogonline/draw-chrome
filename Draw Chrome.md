@@ -15,7 +15,9 @@ Draw Chrome is a cyberpunk hack of Draw Steel, in early prototyping. The Claude 
 
 - [[Character Creation]]
 - [[Background]]
+- [[Languages]]
 - [[Skills]]
+- [[Perks]]
 - [[Career - Sysadmin]]
 - [[Traits]]
 - [[Chrome]]
