@@ -28,12 +28,12 @@ At 1st level, you may install up to 3 pieces of Chrome.
 **Netrunners:** You start with a Neural Port installed in a Neural Link slot, and it does not count against your 1st-level Chrome limit. You need it to use Hack abilities.
 ## Starting Chrome
 
-- **Neural Port (Neural Link):** *The Neural Link has been described by TIME magazine as humanity's newest organ. Includes a port mounted in the back of your neck and a cable emerging from your wrist, essential for life in the dark future. Allows you to interface and manipulate machines and devices easier.* You gain the Jack-In maneuver and while jacked in you gain 1 edge in power rolls related to the machine or device you are jacked into.
-- **Cyberoptics (Optics):** *Vat-grown, silicon-clad eyes, a screen built right into your skull that can be customized to your every need.* You gain 1 edge in power rolls related to sight. You are also able to display images, readouts or data into your field of view. Such as the UI of a device you are jacked into.
+- **Neural Port (Neural Link):** *The Neural Link has been described by TIME magazine as humanity's newest organ. It includes a port mounted in the back of your neck and a cable emerging from your wrist, essential for life in the dark future.* You gain the Jack-In maneuver. While you are jacked in to a machine or device, you gain 1 edge on power rolls related to it.
+- **Cyberoptics (Optics):** *Vat-grown, silicon-clad eyes with a screen built right into your skull, customizable to your every need.* You gain 1 edge on power rolls related to sight, and you can display images, readouts and data in your field of view, such as the interface of a device you are jacked in to.
 - **Smartlink (Upper Motorics):** *An ad reads: Smartlink! Because aiming is so last century.* Once per round when you make a ranged weapon strike, you ignore 1 bane from cover.
-- **Reflex Booster (Neural Link):** *Fielded for the first time in the Registan Desert by the Red Army, vets from around that time said that dodging bullets was almost worth the heat.* You gain the Reflex Spike triggered action.
+- **Reflex Booster (Neural Link):** *First fielded by the Red Army in the Registan Desert, the Reflex Booster had vets saying that dodging bullets was almost worth the heat.* You gain the Reflex Spike triggered action.
 - **Subdermal Plating (Internal):** *Thin ultralight carbon-kevlar film woven between the integumentary organ and muscle.* You gain a +6 bonus to Stamina, and this bonus increases by 6 at 4th, 7th and 10th levels.
-- **Arm Blades (Upper Motorics):** *Largely unpractical, mentally taxing, and spirtually ablating... Insanely cool though.* Your unarmed free strikes count as weapon strikes and deal an extra 2 damage.
+- **Arm Blades (Upper Motorics):** *Largely impractical, mentally taxing and spiritually ablating... Insanely cool though.* Your unarmed free strikes count as weapon strikes and deal an extra 2 damage.
 - **Bone Lacing (Internal):** *Thin titanium veins snake their way around your bones.* You gain a +1 bonus to stability.
 - **Synthetic Plumbing (Internal):** *One of the side effects causes you to stop having a perceptible pulse.* You cannot be made bleeding.
 - **Air Gap Module (Neural Link):** *A hardware switch that cuts every wireless port you own.* Hack abilities that target you take a bane.
