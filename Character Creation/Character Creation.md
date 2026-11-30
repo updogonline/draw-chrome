@@ -11,7 +11,7 @@ You build an edgerunner the same way you build a Draw Steel hero, with a few new
 4. **Class:** Choose your class and its subclass. You gain your class's starting characteristics, Stamina, Recoveries and 1st-level features. Netrunners choose a hat as their subclass.
 5. **Loadout:** Choose a Loadout, if your class uses one. Netrunners choose a [[Cyberdeck]] and [[ICE]] instead.
 6. **Chrome:** Install up to 3 pieces of Starting [[Chrome]] and gain permanent [[Stress]] for any area with 2 or more filled slots (see Chrome). Netrunners also start with a Neural Port.
-7. **Complication:** Optionally choose a Complication.
+7. **Complication:** Optionally choose a Complication (see [[Complications]]).
 8. **Details:** Name, look, and the reason you have not quit yet.
 
 Unless noted otherwise, each step uses the Draw Steel rules for the step it replaces.
