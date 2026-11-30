@@ -3,7 +3,7 @@ tags: [draw-chrome, index]
 ---
 # Draw Chrome
 
-Draw Chrome is a cyberpunk hack of Draw Steel, in early prototyping. The Claude Doc "Draw Chrome" is the source of truth, and this vault mirrors it one note per section.
+Draw Chrome is a cyberpunk hack of Draw Steel, in early prototyping.
 
 ## Rules
 
