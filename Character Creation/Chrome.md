@@ -41,6 +41,8 @@ At 1st level, you may install up to 3 pieces of Chrome.
 
 **Reflex Spike (Triggered Action, Chrome).** Trigger: A creature targets you with a strike. Effect: The strike takes a bane. You can use Reflex Spike once per encounter.
 
+**Jack-In (Maneuver, Chrome).** Distance: Ranged 2. Target: One machine or device, meaning anything with a powered port. Effect: You run your cable to the target and become jacked in to it. If the target is secured, you must first succeed on an Intrusion test. You can be jacked in to 1 machine or device at a time. You stay jacked in until you use a maneuver to unplug, end your turn more than 2 squares from the target or the target loses power.
+
 ## Fashionware
 
 Fashionware is cosmetic Chrome. It changes how you look, not what you can do, and it still has a wireless port. Fashionware is easy to get.
