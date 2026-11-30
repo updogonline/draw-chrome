@@ -3,7 +3,7 @@ tags: [draw-chrome, character-creation]
 ---
 # Stress
 
-Stress is what the life does to you. It runs from 0 to 10, and it is made up of permanent Stress from your [[Chrome]] and temporary Stress from everything else.
+Stress is what living life on the edge does to you. It runs from 0 to 10, and it is made up of permanent Stress from your [[Chrome]] and temporary Stress from everything else.
 
 The Director decides when you would gain temporary Stress. A gig gone bad, a betrayal or a debt you cannot refuse are all good reasons. Permanent Stress from Chrome is gained automatically.
 
