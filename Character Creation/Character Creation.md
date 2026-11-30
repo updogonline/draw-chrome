@@ -5,8 +5,8 @@ tags: [draw-chrome, character-creation]
 
 You build an edgerunner the same way you build a Draw Steel hero, with a few new names and one new step. Character creation is comprised of these steps:
 
-1. **Background:** Choose where you grew up and who raised you. [[Background]] replaces Culture. Choose an Environment, an Organization and an Upbringing, and gain the skill each one grants (see Background).
-2. **Career:** Choose what you did before you started running. You gain your [[Career - Sysadmin|Career]]'s Signature Trait, skills, Wealth and perk, then roll or choose an Inciting Incident (see Career).
+1. **Career:** Choose what you did before you started running. You gain your [[Career - Sysadmin|Career]]'s Signature Trait, skills, Wealth and perk, then roll or choose an Inciting Incident (see Career).
+2. **Background:** Choose where you grew up and who raised you. [[Background]] replaces Culture. Choose an Environment, an Organization and an Upbringing, and gain the skill each one grants (see Background). Your Career suggests a Quick Build Background you can take as written.
 3. **Traits:** Spend 3 Trait Points on traits. Your Career and [[Traits]] replace Ancestry (see Traits).
 4. **Class:** Choose your class and its subclass. You gain your class's starting characteristics, Stamina, Recoveries and 1st-level features. Netrunners choose a hat as their subclass.
 5. **Loadout:** Choose a Loadout, if your class uses one. Netrunners choose a [[Cyberdeck]] and [[ICE]] instead.

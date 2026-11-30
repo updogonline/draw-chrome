@@ -8,5 +8,6 @@ tags: [draw-chrome, design]
 - Lightning damage is a placeholder. Draw Chrome may want its own Neural damage type.
 - The Solo class name clashes with Draw Steel's Solo monster role.
 - Outside the Netrunner slice: [[Stress]] is cleared through downtime projects. Therapy reduces permanent Stress by 1 or temporary Stress by 1d3 per completion, and shorter projects like Party reduce temporary Stress by 1. The Draw Steel project list needs a cyberpunk rewrite, and permanent Stress should become a tracked number gained on install so Therapy can lower it.
+- Complications: there is no Complication list yet.
 
 Back to [[Draw Chrome]]

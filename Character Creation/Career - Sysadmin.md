@@ -9,7 +9,9 @@ tags: [draw-chrome, character-creation, career]
 
 - **Skills:** One skill from the crafting group and one skill from the knowledge group.
 - **Wealth:** +1.
-- **Perk:** One perk from the lore group.
+- **Perk:** One perk from the knowledge group.
+
+**Quick Build:** Urban (Eavesdrop), Corporate (Persuade) and Managerial (Corporations).
 
 **Inciting Incident.** Something made you quit. Roll a d6 or choose.
 

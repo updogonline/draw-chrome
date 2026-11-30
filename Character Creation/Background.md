@@ -5,6 +5,8 @@ tags: [draw-chrome, character-creation]
 
 Your Background is made of an Environment, an Organization and an Upbringing, each of which grants a skill as a Draw Steel Culture does. Only the names and the fiction change.
 
+Each [[Career - Sysadmin|Career]] suggests a Quick Build: an Environment, an Organization and an Upbringing that fit its fiction, with a skill picked for each. Take it as written or build your own.
+
 | Aspect | Draw Steel | Draw Chrome | Skills |
 | --- | --- | --- | --- |
 | Environment | Urban | Urban | One skill from the interpersonal or intrigue skill groups. |
